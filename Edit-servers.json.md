@@ -26,4 +26,4 @@ Example of servers.json:
 
 `port`: game server query port
 
-`channel`: the channel id - the channel that displays the server embed, channel id can be got by `Copy ID`
+`channel`: channel id - the channel that displays the server embed, channel id can be got by `Copy ID`
