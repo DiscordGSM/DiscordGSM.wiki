@@ -27,3 +27,6 @@ Example of servers.json:
 `port`: game server query port
 
 `channel`: channel id - the channel that displays the server embed, channel id can be got by `Copy ID`
+
+![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/copy-id.png)
+
