@@ -16,7 +16,7 @@ Get the invite link from <https://discordapp.com/developers/applications/> with 
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/heroku-command.png)
 
-3. Copy the bot invite link and invite to your server
+3. Copy the bot invite link and invite it to your server
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/invite-link.png)
 
