@@ -7,7 +7,7 @@
 ## Invite DiscordGSM to your server
 #### Method 1:
 Get the invite link from <https://discordapp.com/developers/applications/> with permission `268954704`
-#### Method 2:
+#### Method 2 ( Recommended ):
 1. Click `Run console`
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/run-console.png)
