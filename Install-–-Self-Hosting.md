@@ -14,3 +14,7 @@ You can install the dependencies by opening up a command prompt and type `pip in
 1. Download source code from <https://github.com/BattlefieldDuck/DiscordGSM/releases>
 2. Edit `bot.py`, change `TOKEN = os.environ["TOKEN"]` to `TOKEN = '<your_bot_token>'`. You can get `<your_bot_token>` on https://discordapp.com/developers/applications/
 3. Run the bot with command `python3 bot.py`
+
+## Invite DiscordGSM to your server
+Get the invite link from <https://discordapp.com/developers/applications/> with permission `268954704`
+Example: `https://discordapp.com/api/oauth2/authorize?client_id=<clientid>&permissions=268954704&scope=bot`
