@@ -17,4 +17,4 @@ You can install the dependencies by opening up a command prompt and type `pip in
 
 ## Invite DiscordGSM to your server
 Get the invite link from <https://discordapp.com/developers/applications/> with permission `268954704`
-Example: `https://discordapp.com/api/oauth2/authorize?client_id=<clientid>&permissions=268954704&scope=bot`
+Example: `https://discordapp.com/api/oauth2/authorize?client_id=<cid>&permissions=268954704&scope=bot`
