@@ -1,8 +1,8 @@
 ## 1. Deploy DiscordGSM to Heroku
-| Branch | Heroku Deploy  | Notes |
-| ------ | -------------- | ----- |
-| DiscordGSM#master | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy) | latest but not guarantee stable |
-| DiscordGSM v1.2.1 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/BattlefieldDuck/DiscordGSM/tree/v1.2.1) | Fix permission issue and some errors
+| Branch | Heroku Deploy  |
+| ------ | -------------- |
+| DiscordGSM v1.2.1 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/BattlefieldDuck/DiscordGSM/tree/v1.2.1)
+| DiscordGSM#master | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 
 ## 2. Invite DiscordGSM to your server
 #### Method 1:
