@@ -1,6 +1,3 @@
-## Self Hosting
-I would prefer you to not host DiscordGSM by yourself, as there are some configurations to do. If you still want to proceed, follow the steps.
-
 ## Prerequisites
 * Python 3 - Python 3.6.10 is preferred
 
