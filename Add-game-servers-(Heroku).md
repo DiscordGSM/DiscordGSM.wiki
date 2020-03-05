@@ -2,6 +2,12 @@ Since Heroku has an ephemeral filesystem, and the dyno will restart every day, a
 
 1. Create a file calls `servers.json`
 2. Edit the `servers.json`
-3. Upload `servers.json` to discord or somewhere else
-4. Add/Edit the Config Vars on Heroku Panel
-5. Restart the worker
+3. Upload the `servers.json` to discord and copy the link by right click.
+
+    ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/uploadserversjson.png)
+
+4. Add/Edit the Config Vars on Heroku Panel, add/edit `SERVERS_JSON_URL` and paste the servers.json link.
+
+    ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/configvars.png)
+
+5. Done
