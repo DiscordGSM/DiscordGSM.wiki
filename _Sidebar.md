@@ -4,3 +4,4 @@
 
 ### Get Started
 1. [Add game servers](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Add-game-servers)
+1. [Add game servers (Heroku)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Heroku))
