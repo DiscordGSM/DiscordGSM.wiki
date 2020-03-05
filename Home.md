@@ -1,7 +1,7 @@
 Welcome to the DiscordGSM wiki!
 
 ### Install
-1. [Deploy to Heroku](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Install-%E2%80%93-Deploy-to-Heroku) ( Recommended )
+1. [Deploy to Heroku](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Install-%E2%80%93-Deploy-to-Heroku)
 2. [Self Hosting](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Install-%E2%80%93-Self-Hosting)
 
 ### Get Started
