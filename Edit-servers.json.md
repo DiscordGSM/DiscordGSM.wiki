@@ -13,6 +13,14 @@ Example of servers.json:
         "game": "Team Fortress 2",
         "addr": "123.456.789.0",
         "port": 27015,
+        "channel": 680969817200656387,
+        "image_url": "https://github.com/DiscordGSM/DiscordGSM/blob/master/images/discordgsm.png?raw=true"
+    },
+    {
+        "type": "UT3Query",
+        "game": "Micecraft: Pocket Edition",
+        "addr": "123.456.789.0",
+        "port": 19132,
         "channel": 680969817200656387
     }
 ]
@@ -28,5 +36,4 @@ Example of servers.json:
 
 `channel`: channel id - the channel that displays the server embed, channel id can be got by `Copy ID`
 
-![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/copy-id.png)
-
+`image_url`: image url (Optional) - the thumbnail of the discord embed
