@@ -1,8 +1,10 @@
-## Method 1 - Edit servers.json directly ( Not applicable with Heroku )
+These methods are not applicable to Heroku!
+
+## Method 1 - Edit servers.json directly
 1. Edit servers.json manually. See: [Edit servers.json](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Edit-servers.json)
 2. Restart the bot
 
-## Method 2 - By upload servers.json ( Not applicable with Heroku )
+## Method 2 - By upload servers.json
 1. Type `!getserversjson`, and download servers.json
 
 2. Edit servers.json manually. See: [Edit servers.json](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Edit-servers.json)
@@ -15,12 +17,12 @@
 
 5. Refresh server list by `!serversrefresh` command
 
-## Method 3 - By commands ( Not applicable with Heroku )
+## Method 3 - By commands
 1. Create channel - `server-list`
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/server-list.png)
 
-2. add servers by `!serveradd` command, channel id can be get by `Copy ID`
+2. add servers by `!serveradd` command, channel id can be got by `Copy ID`
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/copy-id.png)
 
