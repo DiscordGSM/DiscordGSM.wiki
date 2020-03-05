@@ -29,5 +29,3 @@ These methods are not applicable to Heroku!
     Usage: ```!serveradd <type> <game> <addr> <port> <channel>```
 
     Example: ```!serveradd "SourceQuery" "Team Fortress 2" "123.456.789.0" 27015 680901361659150526```
-
-3. Refresh server list by `!serversrefresh` command
