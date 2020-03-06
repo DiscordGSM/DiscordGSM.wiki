@@ -18,11 +18,7 @@ These methods are not applicable to Heroku!
 5. Refresh server list by `!serversrefresh` command
 
 ## Method 3 - Edit servers.json using commands
-1. Create channel - `server-list`
-
-    ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/server-list.png)
-
-2. add servers by `!serveradd` command, channel id can be got by `Copy ID`
+1. Add servers by `!serveradd` command, channel id can be got by `Copy ID`
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/copy-id.png)
 
