@@ -26,11 +26,11 @@ Example of servers.json:
 ]
 ```
 #### Fields
-`type`: type of query method, currently support `SourceQuery` only.
+`type`: type of query method, currently support `SourceQuery`and `UT3Query` only.
 
 `game`: name of the game, it can be any string
 
-`addr`: game server ip address
+`addr`: game server ip address or domain name
 
 `port`: game server query port
 
