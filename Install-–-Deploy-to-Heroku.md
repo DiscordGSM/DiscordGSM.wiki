@@ -30,3 +30,6 @@ Get the invite link from <https://discordapp.com/developers/applications/> with 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/worker.png)
     
 3. DiscordGSM is now online 🥰
+
+## 4. Add game servers
+See: https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Heroku)
