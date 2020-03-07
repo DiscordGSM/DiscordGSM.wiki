@@ -11,6 +11,13 @@ Example of servers.json:
     {
         "type": "SourceQuery",
         "game": "Team Fortress 2",
+        "addr": "my.domain.com",
+        "port": 27010,
+        "channel": 680969817200656387
+    },
+    {
+        "type": "SourceQuery",
+        "game": "Team Fortress 2",
         "addr": "123.456.789.0",
         "port": 27015,
         "channel": 680969817200656387,
