@@ -21,7 +21,8 @@ Example of servers.json:
         "addr": "123.456.789.0",
         "port": 27015,
         "channel": 680969817200656387,
-        "image_url": "https://github.com/DiscordGSM/DiscordGSM/blob/master/images/discordgsm.png?raw=true"
+        "image_url": "https://github.com/DiscordGSM/DiscordGSM/blob/master/images/discordgsm.png?raw=true",
+        "custom": "Join this server now! Free VIP!"
     },
     {
         "type": "UT3Query",
@@ -44,3 +45,5 @@ Example of servers.json:
 `channel`: channel id - the channel that displays the server embed, channel id can be got by `Copy ID`
 
 `image_url`: image url (Optional) - the thumbnail of the discord embed
+
+`custom`: image url (Optional) - the thumbnail of the discord embed
