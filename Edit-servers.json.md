@@ -46,4 +46,4 @@ Example of servers.json:
 
 `image_url`: image url (Optional) - the thumbnail of the discord embed
 
-`custom`: image url (Optional) - the thumbnail of the discord embed
+`custom`: custom message (Optional) - the custom message on the discord embed
