@@ -14,5 +14,9 @@
 2. [UT3Query](https://github.com/DiscordGSM/DiscordGSM/wiki/UT3Query)
 3. [GamedigQuery](https://github.com/DiscordGSM/DiscordGSM/wiki/GamedigQuery)
 
+### Update
+1. [Update DiscordGSM (Heroku)](https://github.com/DiscordGSM/DiscordGSM/wiki/Update-DiscordGSM-(Heroku))
+2. [Update DiscordGSM](https://github.com/DiscordGSM/DiscordGSM/wiki/Update-DiscordGSM)
+
 ### Advanced
 1. [Start on Boot (Linux)](https://github.com/DiscordGSM/DiscordGSM/wiki/Start-on-Boot-(Linux))
