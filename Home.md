@@ -17,4 +17,4 @@ Welcome to the DiscordGSM wiki!
 3. [GamedigQuery](https://github.com/DiscordGSM/DiscordGSM/wiki/GamedigQuery)
 
 ### Advanced
-1. [Start on Boot (Linux)](https://github.com/DiscordGSM/DiscordGSM/wiki/Start-on-Boot-(Linux))/wiki/Start-on-Boot-(Linux))
+1. [Start on Boot (Linux)](https://github.com/DiscordGSM/DiscordGSM/wiki/Start-on-Boot-(Linux))
