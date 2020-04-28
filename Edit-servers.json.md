@@ -1,5 +1,5 @@
-Example of servers.json:
-```
+servers.json example:
+```json
 [
     {
         "type": "SourceQuery",
@@ -10,10 +10,11 @@ Example of servers.json:
     },
     {
         "type": "SourceQuery",
-        "game": "Team Fortress 2",
+        "game": "My baby game",
         "addr": "my.domain.com",
         "port": 27010,
-        "channel": 680969817200656387
+        "channel": 680969817200656387,
+        "country": "HK"
     },
     {
         "type": "SourceQuery",
@@ -29,6 +30,13 @@ Example of servers.json:
         "game": "Micecraft: Pocket Edition",
         "addr": "123.456.789.0",
         "port": 19132,
+        "channel": 680969817200656387
+    },
+    {
+        "type": "GamedigQuery",
+        "game": "csgo",
+        "addr": "123.456.789.0",
+        "port": 27015,
         "channel": 680969817200656387
     }
 ]
@@ -47,3 +55,5 @@ Example of servers.json:
 `image_url`: image url (Optional) - the thumbnail of the discord embed
 
 `custom`: custom message (Optional) - the custom message on the discord embed
+
+`country`: country tag (Optional | Generate Automatically) - the country displayed on the discord embed
