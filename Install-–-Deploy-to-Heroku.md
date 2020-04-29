@@ -2,7 +2,7 @@
 | Branch | Heroku Deploy  |
 | ------ | -------------- |
 | DiscordGSM#master | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
-| DiscordGSM v1.4.0 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/BattlefieldDuck/DiscordGSM/tree/v1.4.0)
+| DiscordGSM v1.5.0 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/BattlefieldDuck/DiscordGSM/tree/v1.5.0)
 
 ## 2. Invite DiscordGSM to your server
 #### Method 1:
