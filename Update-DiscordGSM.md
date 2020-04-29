@@ -1,4 +1,4 @@
-## Update using update.py (Recommanded)
+## Update using update.py (Recommended)
 #### Windows user:
 Click the **update.bat** or **update.py**
 
