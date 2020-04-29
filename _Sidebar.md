@@ -9,7 +9,7 @@
 ### Configuration
 1. [Edit servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
 
-### Support Query Type
+### Query Type
 1. [SourceQuery](https://github.com/DiscordGSM/DiscordGSM/wiki/SourceQuery)
 2. [UT3Query](https://github.com/DiscordGSM/DiscordGSM/wiki/UT3Query)
 3. [GamedigQuery](https://github.com/DiscordGSM/DiscordGSM/wiki/GamedigQuery)
