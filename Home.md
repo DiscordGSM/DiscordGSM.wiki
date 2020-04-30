@@ -10,6 +10,8 @@ Welcome to the DiscordGSM wiki!
 
 ### Configuration
 1. [Edit servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
+2. [Settings (Heroku)](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings-(Heroku))
+3. [Settings](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings)
 
 ### Query Type
 1. [SourceQuery](https://github.com/DiscordGSM/DiscordGSM/wiki/SourceQuery)
