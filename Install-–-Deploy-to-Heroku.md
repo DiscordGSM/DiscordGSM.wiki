@@ -1,3 +1,5 @@
+Heroku is a cloud platform that lets users build, deliver, monitor and scale apps
+
 ## 1. Deploy DiscordGSM to Heroku
 | Branch | Heroku Deploy  |
 | ------ | -------------- |
