@@ -1,10 +1,10 @@
 Heroku is a cloud platform that lets users build, deliver, monitor and scale apps
 
 ## 1. Deploy DiscordGSM to Heroku
-| Branch | Heroku Deploy  |
-| ------ | -------------- |
-| DiscordGSM#master | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
-| DiscordGSM v1.6.0 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/DiscordGSM/DiscordGSM/tree/v1.6.0)
+| Branch | Heroku Deploy  | Note |
+| ------ | -------------- | ---- |
+| DiscordGSM#master | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy) | Latest |
+| DiscordGSM v1.6.0 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/DiscordGSM/DiscordGSM/tree/v1.6.0) | Stable (Recommended) |
 
 ## 2. Invite DiscordGSM to your server
 #### Method 1:
