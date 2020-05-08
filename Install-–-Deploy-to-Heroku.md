@@ -7,6 +7,8 @@ Heroku is a cloud platform that lets users build, deliver, monitor and scale app
 | DiscordGSM v1.6.0 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/DiscordGSM/DiscordGSM/tree/v1.6.0) | Stable (Recommended) |
 
 ## 2. Invite DiscordGSM to your server
+    ⚠️ If you don't grant the bot with permission `268954704`, the bot will not fully functional and not working is expected.
+
 #### Method 1:
 Get the invite link from <https://discordapp.com/developers/applications/> with permission `268954704`
 #### Method 2:
