@@ -2,7 +2,7 @@ Since Heroku has an ephemeral filesystem, and the dyno will restart every day, a
 
 1. Create a file calls `servers.json` on your own computer
 2. Edit servers.json. See: [Edit servers.json](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Edit-servers.json)
-3. Upload the `servers.json` to discord and copy the link by right click.
+3. Upload the `servers.json` to discord and copy the link by right click on the blue text.
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/uploadserversjson.png)
 
