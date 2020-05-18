@@ -6,7 +6,7 @@ Since Heroku has an ephemeral filesystem, and the dyno will restart every day, a
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/uploadserversjson.png)
 
-4. Add/Edit the Config Vars on Heroku Panel, add/edit `SERVERS_JSON_URL` and paste the servers.json link.
+4. On Heroku panel, `Settings` -> `Reveal Config Vars`, add/edit `SERVERS_JSON_URL` and paste the servers.json link.
 
     ![screenshot](https://github.com/BattlefieldDuck/DiscordGSM/raw/master/images/configvars.png)
 
