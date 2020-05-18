@@ -1,6 +1,6 @@
 Since Heroku has an ephemeral filesystem, and the dyno will restart every day, any changes on the servers.json will cause data loss on the Heroku system. Therefore, DiscordGSM reads the `SERVERS_JSON_URL` env value and download the servers.json on every startup.
 
-1. Create a file calls `servers.json`
+1. Create a file calls `servers.json` on your own computer
 2. Edit servers.json. See: [Edit servers.json](https://github.com/BattlefieldDuck/DiscordGSM/wiki/Edit-servers.json)
 3. Upload the `servers.json` to discord and copy the link by right click.
 
