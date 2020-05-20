@@ -4,7 +4,7 @@
 
 ### Get Started
 1. [Add game servers (Heroku)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Heroku))
-2. [Add game servers](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers)
+2. [Add game servers](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Self Hosting))
 
 ### Configuration
 1. [Edit servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
