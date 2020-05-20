@@ -24,4 +24,4 @@ Welcome to the DiscordGSM wiki!
 2. [Update DiscordGSM (Self Hosting)](https://github.com/DiscordGSM/DiscordGSM/wiki/Update-DiscordGSM-(Self-Hosting))
 
 ### Advanced
-1. [Start on Boot (Linux)](https://github.com/DiscordGSM/DiscordGSM/wiki/Start-on-Boot-(Linux))on-Boot-(Linux))
+1. [Start on Boot (Linux)](https://github.com/DiscordGSM/DiscordGSM/wiki/Start-on-Boot-(Linux))
