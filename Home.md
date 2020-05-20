@@ -1,12 +1,13 @@
 Welcome to the DiscordGSM wiki!
 
 ### Install
-1. [Deploy to Heroku](https://github.com/DiscordGSM/DiscordGSM/wiki/Install-%E2%80%93-Deploy-to-Heroku)
-2. [Self Hosting](https://github.com/DiscordGSM/DiscordGSM/wiki/Install-%E2%80%93-Self-Hosting)
+1. [Invite DiscordGSM](https://github.com/DiscordGSM/DiscordGSM/wiki/Invite-DiscordGSM)
+2. [Deploy to Heroku](https://github.com/DiscordGSM/DiscordGSM/wiki/Install-%E2%80%93-Deploy-to-Heroku)
+3. [Self Hosting](https://github.com/DiscordGSM/DiscordGSM/wiki/Install-%E2%80%93-Self-Hosting)
 
 ### Get Started
 1. [Add game servers (Heroku)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Heroku))
-2. [Add game servers](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers)
+2. [Add game servers (Self Hosting)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Self-Hosting))
 
 ### Configuration
 1. [Edit servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
@@ -20,7 +21,7 @@ Welcome to the DiscordGSM wiki!
 
 ### Update
 1. [Update DiscordGSM (Heroku)](https://github.com/DiscordGSM/DiscordGSM/wiki/Update-DiscordGSM-(Heroku))
-2. [Update DiscordGSM](https://github.com/DiscordGSM/DiscordGSM/wiki/Update-DiscordGSM)
+2. [Update DiscordGSM (Self Hosting)](https://github.com/DiscordGSM/DiscordGSM/wiki/Update-DiscordGSM-(Self-Hosting))
 
 ### Advanced
-1. [Start on Boot (Linux)](https://github.com/DiscordGSM/DiscordGSM/wiki/Start-on-Boot-(Linux))
+1. [Start on Boot (Linux)](https://github.com/DiscordGSM/DiscordGSM/wiki/Start-on-Boot-(Linux))on-Boot-(Linux))
