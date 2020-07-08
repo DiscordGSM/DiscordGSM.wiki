@@ -3,10 +3,12 @@ servers.json example:
 [
     {
         "type": "SourceQuery",
-        "game": "Team Fortress 2",
-        "addr": "123.456.789.0",
-        "port": 27010,
-        "channel": 680969817200656387
+        "game": "Counter-Strike 1.6",
+        "addr": "189.1.173.200",
+        "port": 27872,
+        "channel": 680969817200656387,
+        "image_url": "https://uploaddeimagens.com.br/images/002/755/150/thumb/counter_strike_by_masonium-d6uk0hs.png?1594174331",
+        "custom": "Entre neste servidor agora!"
     },
     {
         "type": "SourceQuery",
