@@ -12,11 +12,11 @@ You can install the dependencies by opening up a command prompt and type `pip in
 ## Set up
 1. Linux user, create a user called `discordgsm` - `adduser discordgsm`. Windows user please skip this step.
 2. Download source code from <https://github.com/DiscordGSM/DiscordGSM/releases>
-3. Edit `settings.json` under `configs` folder, set `"token"="<bot_token>"`. You can get `<bot_token>` on https://discordapp.com/developers/applications/
+3. Edit `settings.json` under `configs` folder, set `"token"="<bot_token>"`. You can get `<bot_token>` on https://discord.com/developers/applications/
 4. Run the bot with command `python3 bot.py`
 
 ## Invite DiscordGSM to your server
-Get the invite link from <https://discordapp.com/developers/applications/> with permission `268954704`
-Ex: `https://discordapp.com/api/oauth2/authorize?client_id=<cid>&permissions=268954704&scope=bot`
+Get the invite link from <https://discord.com/developers/applications/> with permission `268954704`
+Ex: `https://discord.com/api/oauth2/authorize?client_id=<cid>&permissions=268954704&scope=bot`
 
 Alternatively, you can get the invite link by - `python3 getbotinvitelink.py`
