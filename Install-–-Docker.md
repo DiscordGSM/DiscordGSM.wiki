@@ -17,3 +17,5 @@ Some useful commands for managing discordgsm-docker image
 1. Start the discordgsm-docker container `docker start discordgsm-docker`
 2. Stop the discordgsm-docker container `docker stop discordgsm-docker`
 3. Attach the discordgsm-docker container (Ctrl D or C to detach) `docker attach discordgsm-docker`
+
+More useful commands -> https://github.com/DiscordGSM/DiscordGSM-Docker/blob/master/useful-commands.txt
