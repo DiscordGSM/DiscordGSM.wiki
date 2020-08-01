@@ -1,0 +1,1 @@
+⚠️ It is suggested to host the DiscordGSM on Heroku if you are not familiar with Docker.
