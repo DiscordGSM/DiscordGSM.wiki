@@ -1,4 +1,4 @@
-    Invite: https://discord.com/oauth2/authorize?client_id=712761553669062778&permissions=268774480&scope=bot
+Invite: **https://discord.com/oauth2/authorize?client_id=712761553669062778&permissions=268774480&scope=bot**
 
 ## Available commands:
 | Commamnds | Notes |
