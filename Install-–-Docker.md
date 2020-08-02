@@ -12,7 +12,7 @@ or, download and set up discordgsm-docker manually, and set configs by config fi
 4. Create and build the discordgsm-docker image to container in detached mode `docker run -d -t --name discordgsm-docker discordgsm-docker`
 
 ## ⚙️ Manage
-Some useful commands for managing discordgsm-docker image
+Some useful commands for managing discordgsm-docker container
 
 1. Start the discordgsm-docker container `docker start discordgsm-docker`
 2. Stop the discordgsm-docker container `docker stop discordgsm-docker`
