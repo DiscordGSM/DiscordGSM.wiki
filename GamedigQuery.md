@@ -19,4 +19,4 @@ servers.json example:
 ]
 ```
 
-Please make sure the `"game"` field must match with the GameDig Type ID
+⚠️ Please make sure the `"game"` field must match with the GameDig Type ID
