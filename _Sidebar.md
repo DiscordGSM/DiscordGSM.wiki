@@ -5,8 +5,7 @@
 4. [Docker](https://github.com/DiscordGSM/DiscordGSM/wiki/Install-%E2%80%93-Docker)
 
 ### Get Started
-1. [Add game servers (Heroku)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Heroku))
-2. [Add game servers (Self Hosting)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Self-Hosting))
+1. [Add game servers (Self Hosting)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Self-Hosting))
 
 ### Configuration
 1. [Edit servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
