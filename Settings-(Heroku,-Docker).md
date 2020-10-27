@@ -14,4 +14,4 @@
 | `FIELD_CURRENTMAP` | `Current Map` |  |
 | `FIELD_PLAYERS` | `Players` |  |
 | `FIELD_COUNTRY` | `Location` |  |
-| `SERVERS_JSON` |  | servers.json |
+| `SERVERS_JSON` | `[]` | servers.json |
