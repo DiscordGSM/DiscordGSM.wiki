@@ -1,3 +1,5 @@
+Website: https://discordgsm.com
+
 Invite: **https://discord.com/oauth2/authorize?client_id=712761553669062778&permissions=268774480&scope=bot**
 
 ## Available commands:
@@ -7,6 +9,7 @@ Invite: **https://discord.com/oauth2/authorize?client_id=712761553669062778&perm
 | `!dgsm addserver <game> <type> <addr> <port>` | Add a server in the channel |
 | `!dgsm delserver <addr> <port>` | Delete a server in the current channel |
 | `!dgsm refresh` | Refresh servers in the current channel |
+| `!dgsm factoryreset <guild_id>` | Delete all servers in current guild |
 | `!dgsm invite` | Get DiscordGSM bot invite link |
 
 ## Examples:
