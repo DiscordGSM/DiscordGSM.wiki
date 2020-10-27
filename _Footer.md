@@ -1,1 +1,1 @@
-Wiki of [DiscordGSM](https://github.com/DiscordGSM/DiscordGSM)
+Wiki of [DiscordGSM](https://github.com/DiscordGSM/DiscordGSM) | Discord: https://discord.gg/Cg4Au9T
