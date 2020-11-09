@@ -1,6 +1,6 @@
 Heroku is a cloud platform that lets users build, deliver, monitor, and scale apps. You can host DiscordGSM - Heroku Version on heroku for free with 500 free hours. If you want to host it 24/7, you can add a credit card on heroku (free) and heroku will give you 450 more free hours to you. It is suggested to create a new heroku account for each bot because each app does count the free hours, it may exceed the quota easily if you host multiple bots on one account.
 
-### 1. Create a new heroku account (Recommmanded, Optional)
+### 1. Create a new heroku account (Recommended, Optional)
 Sign up for free and experience Heroku today: <https://signup.heroku.com/login>
 
 ### 2. Generate a bot token from Discord Developer Portal
