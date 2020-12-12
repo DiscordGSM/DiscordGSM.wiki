@@ -5,12 +5,12 @@ Invite: **https://discord.com/oauth2/authorize?client_id=712761553669062778&perm
 ## Available commands:
 | Commamnds | Notes |
 | --------- | ----- |
-| `!dgsm info` | Monitoriaus Informacija. |
-| `!dgsm addserver <game> <type> <addr> <port>` | įdėti Monitorių į kanalą |
-| `!dgsm delserver <addr> <port>` | Ištrinti monitoriu pasirinktame Kanale |
-| `!dgsm refresh` | Perkrauti serverį pasirinktam kanale |
+| `!dgsm info` | DiscordGSM Information |
+| `!dgsm addserver <game> <type> <addr> <port>` | Add a server in the channel |
+| `!dgsm delserver <addr> <port>` | Delete a server in the current channel |
+| `!dgsm refresh` | Refresh servers in the current channel |
 | `!dgsm factoryreset <guild_id>` | Delete all servers in current guild |
-| `!dgsm invite` | Monitoriaus pakvietimas |
+| `!dgsm invite` | Get DiscordGSM bot invite link |
 
 ## Examples:
 #### Add server:
