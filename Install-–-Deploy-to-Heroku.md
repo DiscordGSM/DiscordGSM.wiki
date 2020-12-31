@@ -13,7 +13,7 @@ Choose a branch to deploy
 | Branch | Heroku Deploy  | Note |
 | ------ | -------------- | ---- |
 | DiscordGSM#master | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy) | Latest (May unstable) |
-| DiscordGSM v1.8.0 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/DiscordGSM/DiscordGSM/tree/v1.8.0) | Stable (Recommended) |
+| DiscordGSM v1.8.1 | [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/DiscordGSM/DiscordGSM/tree/v1.8.1) | Stable (Recommended) |
 
 then, input the `App name` and `Config Vars` and `Deploy app`. (You can update the Config Vars later, no worries)
 
