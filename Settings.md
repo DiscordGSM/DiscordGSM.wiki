@@ -1,4 +1,4 @@
-## .env configuration.
+## .env configuration
 
 | Field | Notes |
 | ----- | ----- |
