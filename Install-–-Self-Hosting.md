@@ -1,11 +1,14 @@
 ## Prerequisites
-* [Python 3.9](https://www.python.org/downloads/)
+* [Python 3.7 or newer](https://www.python.org/downloads/)
+* [NodeJS 14 or newer](https://nodejs.org/en/)
 
 You can install the dependencies by opening up a command prompt and type `pip install -r requirements.txt`
 
 ## Set up
 1. Linux user, create a user called `discordgsm` - `adduser discordgsm`. Windows user please skip this step.
 2. Download source code from <https://github.com/DiscordGSM/DiscordGSM/releases>
+3. Install Python dependencies: From the bot folder us the cmd: `pip install -r requirements.txt`
+3. Install Node dependencies: From the bot folder us the cmd: `npm install`
 3. Rename `servers_template.json` to `servers.json`
 4. Rename `dot_env` to `.env`
 5. Edit both files with your configurations, details about the config files are in this wiki.
