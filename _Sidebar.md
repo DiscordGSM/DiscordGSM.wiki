@@ -10,7 +10,6 @@
 ### Configuration
 1. [servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
 2. [.env](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings)
-3. [Settings (Heroku, Docker)](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings-(Heroku,-Docker))
 
 ### Query Type
 1. [SourceQuery](https://github.com/DiscordGSM/DiscordGSM/wiki/SourceQuery)
