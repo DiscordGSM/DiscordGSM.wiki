@@ -8,7 +8,7 @@
 1. [Add game servers (Self Hosting)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Self-Hosting))
 
 ### Configuration
-1. [Servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
+1. [servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
 2. [.env](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings)
 3. [Settings (Heroku, Docker)](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings-(Heroku,-Docker))
 
