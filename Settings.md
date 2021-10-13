@@ -1,4 +1,4 @@
-## settings.json configuration.
+## .env configuration.
 
 | Field | Notes |
 | ----- | ----- |
@@ -41,4 +41,3 @@ DGSM_FIELD_UNKNOWN="Unknown"
 DGSM_FIELD_JOIN="Join Server"
 DGSM_FIELD_LAUNCH="Launch Game"
 ```
-
