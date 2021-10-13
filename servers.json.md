@@ -88,7 +88,7 @@ Use Visual Studio Code or Notepad++ to edit to avoid errors.
         "country": "CA",
         "color": "#bf0b01",
         "title": "7 Days to Die",
-        "public_address": "7d2d.bucherons.ca:25000",
+        "public_address": "7d2d.domain.ca:25000",
         "locked": true,
         "password": "serverpassword",
         "maxplayers": 32,
