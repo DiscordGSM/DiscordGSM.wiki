@@ -10,8 +10,8 @@ Welcome to the DiscordGSM wiki!
 1. [Add game servers (Self Hosting)](https://github.com/DiscordGSM/DiscordGSM/wiki/Add-game-servers-(Self-Hosting))
 
 ### Configuration
-1. [Edit servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
-3. [Settings](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings)
+1. [servers.json](https://github.com/DiscordGSM/DiscordGSM/wiki/Edit-servers.json)
+2. [.env](https://github.com/DiscordGSM/DiscordGSM/wiki/Settings)
 
 ### Query Type
 1. [SourceQuery](https://github.com/DiscordGSM/DiscordGSM/wiki/SourceQuery)
