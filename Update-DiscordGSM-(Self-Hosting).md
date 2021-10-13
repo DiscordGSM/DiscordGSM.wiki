@@ -6,7 +6,7 @@ Click the **update.bat** or **update.py**
 Run command `./update.sh` or `python3 update.py`
 
 #### Git user:
-git clone https://github.com/DiscordGSM/DiscordGSM.git
+`git clone https://github.com/DiscordGSM/DiscordGSM.git`
 
 ## Update manually
 Steps:
