@@ -1,6 +1,6 @@
-Formatting the JSON is hard for newbies, if you are not familiar with JSON format yet, it is suggested to use a JSON editor to edit the JSON to keep the syntax correct. Online JSON Editor: <https://jsoneditoronline.org/>
+Use Visual Studio Code or Notepad++ to edit to avoid errors.
 
-### Servers JSON Notes
+### servers.JSON
 | Field | Type | Requirements | Notes |
 |-------|------|--------------|-------|
 |`comment`| string | optional |Informations displayed in the error messages on the console, also usefull to read through servers.json|
@@ -23,6 +23,7 @@ Formatting the JSON is hard for newbies, if you are not familiar with JSON forma
 |`map`| string | optional |Overwrite Map Name. set to false to remove field.|
 |`maxplayers`| int | optional |Maximum number of players, overwrite auto-detection if defined.|
 |`hostname`| string | optional |replaces the value of hostname.|
+
 ### Template:
 ```json
 [
@@ -50,6 +51,7 @@ Formatting the JSON is hard for newbies, if you are not familiar with JSON forma
     }
 ]
 ```
+
 ### Example:
 ```json
 [
