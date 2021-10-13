@@ -1,6 +1,6 @@
 ## Prerequisites
-* [Python 3.7 or newer](https://www.python.org/downloads/)
-* [NodeJS 14 or newer](https://nodejs.org/en/)
+* [Python 3.9 or newer](https://www.python.org/downloads/)
+* [NodeJS 16 or newer](https://nodejs.org/en/)
 
 You can install the dependencies by opening up a command prompt and type `pip install -r requirements.txt`
 
