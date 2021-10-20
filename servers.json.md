@@ -1,4 +1,5 @@
 Use Visual Studio Code or Notepad++ to edit to avoid errors.
+autofill fields are optional.
 
 ### servers.JSON
 | Field | Type | Requirements | Notes |
