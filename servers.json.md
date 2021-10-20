@@ -5,7 +5,7 @@ Use Visual Studio Code or Notepad++ to edit to avoid errors.
 |-------|------|--------------|-------|
 |`comment`| string | optional |Informations displayed in the error messages on the console, also usefull to read through servers.json|
 |`type`| string | mandatory |`gamedigquery` , `sourcequery` , `ut3query` or `fake`|
-|`game`| string | mandatory |See https://github.com/gamedig/node-gamedig|
+|`game`| string | mandatory |For gamedigquery see https://github.com/gamedig/node-gamedig|
 |`address`| string | mandatory |Relative server address.|
 |`port`| int | mandatory |Server Port.|
 |`channel`| int | mandatory |Discord channel id.|
