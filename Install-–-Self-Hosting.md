@@ -88,15 +88,25 @@ RestartSec=10
 WantedBy=multi-user.target
 ```
 11.2 Reload the service daemon:
-```systemctl daemon-reload```
+```
+systemctl daemon-reload
+```
 11.3 Enable your service:
-```systemctl enable discordgsm.service```
+```
+systemctl enable discordgsm.service
+```
 11.4 Start your service:
-```systemctl start discordgsm.service```
+```
+systemctl start discordgsm.service
+```
 11.5 Check that it works:
-```systemctl status discordgsm.service```
+```
+systemctl status discordgsm.service
+```
 
 # Invite DiscordGSM to your server
 The bot will output it's invite link to the console on startup.
 
-`https://discord.com/api/oauth2/authorize?client_id={clientid}&permissions=93184&scope=bot`
+```
+https://discord.com/api/oauth2/authorize?client_id={clientid}&permissions=93184&scope=bot
+```
