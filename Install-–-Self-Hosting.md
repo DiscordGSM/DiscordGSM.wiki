@@ -1,5 +1,5 @@
 ## Prerequisites
-* [Python 3.9 or newer](https://www.python.org/downloads/)
+* [Python 3.8 or newer](https://www.python.org/downloads/)
 * [NodeJS 16 or newer](https://nodejs.org/en/)
 
 ## Setup Windows
