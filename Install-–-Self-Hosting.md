@@ -11,11 +11,16 @@
 6. Edit both files with your configurations, details about the config files are in this wiki.
 7. Run the bot with command `python bot.py`
 
-## Setup Linux
+## Setup Linux (Ubuntu 20.04 is recommended)
 0. Connect as root.
-1. Update Linux
+1. Update Linux and cleanup previous node.
 ```
 apt update -y && apt upgrade -y && apt dist-upgrade -y
+apt remove --purge nodejs npm
+apt clean
+apt autoclean
+apt install -f
+apt autoremove
 ```
 2. Install Python3-Pip and NodeJS 17 and gamedig:
 ```
