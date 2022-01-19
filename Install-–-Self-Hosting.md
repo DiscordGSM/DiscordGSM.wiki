@@ -13,32 +13,18 @@
 
 ## Setup Linux
 0. Connect as root.
-1. Install Python 3.10:
+1. Update Linux
 ```
-add-apt-repository ppa:deadsnakes/ppa
-apt-get update
-apt-get install python3.10
-update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.8 1
-update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.10 2
+apt update -y && apt upgrade -y && apt dist-upgrade -y
 ```
-1.1 Select Python version 3.10:
+2. Install Python3-Pip and NodeJS 17 and gamedig:
 ```
-update-alternatives --config python3
-```
-1.2 Confirm the version:
-```
-python3 -V
-```
-1.3 Install pip:
-```
-apt-get install python3-pip
-```
-2. Install NodeJS 17:
-```
-sudo apt -y update && sudo apt -y upgrade
-curl -sL https://deb.nodesource.com/setup_17.x | sudo bash -
-sudo apt-get install -y nodejs
+apt install software-properties-common -y
+curl -sL https://deb.nodesource.com/setup_17.x | bash -
+apt install -y nodejs
 node -v
+npm install gamedig -g
+apt install python3-pip -y
 ```
 3. Create a user called discordgsm and switch to that user:
 ```
@@ -54,16 +40,13 @@ cd DiscordGSM
 ```
 python3 -m pip install -r requirements.txt
 ```
-6. Install Node dependencies as root:
-```
-exit
-npm install -g gamedig
-su discordgsm
-```
 7. Rename `servers_template.json` to `servers.json` and [configure it](https://github.com/DiscordGSM/DiscordGSM/wiki/servers.json)
 8. Rename `dot_env` to `.env` and [configure it](https://github.com/DiscordGSM/DiscordGSM/wiki/.env)
 9. Edit both files with your configurations, details about the config files are in this wiki.
-10. Run the bot with command `python bot.py` or `python3 bot.py` on linux.
+10. Run the bot with command `python bot.py` or `python3 bot.py` on linux to test it.
+
+**Type exit to logout of the discordgsm user session to return to root**
+
 11. Create a service to run the bot automatically on boot and auto-restart it.
 ```
 nano /etc/systemd/system/discordgsm.service
