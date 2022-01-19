@@ -84,9 +84,13 @@ systemctl start discordgsm.service
 ```
 systemctl status discordgsm.service
 ```
+11.6 Monitor your service with:
+```
+journalctl -u discordgsm.service -f
+```
 
 # Invite DiscordGSM to your server
-The bot will output it's invite link to the console on startup.
+The bot will output it's invite link to the console on manual startup.
 
 ```
 https://discord.com/api/oauth2/authorize?client_id={clientid}&permissions=93184&scope=bot
