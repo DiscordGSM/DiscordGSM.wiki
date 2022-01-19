@@ -48,6 +48,7 @@ su - discordgsm
 4. Download source code from <https://github.com/DiscordGSM/DiscordGSM/releases>:
 ```
 git clone https://github.com/DiscordGSM/DiscordGSM.git
+cd DiscordGSM
 ```
 5. Install Python dependencies:
 ```
